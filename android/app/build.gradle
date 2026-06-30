@@ -116,4 +116,13 @@ dependencies {
     } else {
         implementation jscFlavor
     }
+
+        ////New Added
+     implementation 'com.google.android.gms:play-services-location:21.0.1'
+
+    //  old
+    // implementation "com.google.android.gms:play-services-location:21.3.0"
 }
+
+
+apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"
